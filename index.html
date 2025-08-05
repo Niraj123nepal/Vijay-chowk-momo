@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vijay chowk Momo center| Momo center in Lalitpur</title>
+  <meta name="description" content="Cloud 9 Restro & Café | Kathmandu’s cozy spot for momo lover,visit us for your perfect pick‑me‑up">
+  <meta name="keywords" content="Momo center, momo center near me, restaurant near me, momo centerin gaushala ">
+  <meta name="author" content="Niraj">
+  <meta property="og:title" content="Vijay chowk Momo center| Momo center in Lalitpur">
+  <meta property="og:description" content="Authentic Nepali grilled sekuwa and more. Visit us in Patan,Lalitpur.">
+  <style>
+
+    html {
+      scroll-padding-top: 80px; 
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #111;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: #222;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      margin: 0;
+    }
+
+    nav a {
+      color: #fff;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    form button {
+      background-color: #d35400;
+      color: white;
+      cursor: pointer;
+    }
+
+    button {
+      background-color: #d35400;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover, form button:hover {
+      background-color: #e67e22;
+    }
+
+    footer {
+      background-color: #111;
+      text-align: center;
+      padding: 20px;
+      color: #aaa;
+    }
+
+    a.map-link {
+      color: #00aaff;
+      text-decoration: underline;
+    }
+
+    #menuImage img {
+      max-width: 90%;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    #Reserve {
+  height: 50vh; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: auto;
+}
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vijay Momo center</h1>
+    <nav>
+      <a href="#Home">Home</a>
+      <a href="#Menu">See Menu</a>
+      <a href="#Location">Location</a>
+      <a href="#Contact">Contact</a>
+
+    </nav>
+  </header>
+
+  <section id="Home" class="hero">
+    <img src="Desigennnn.png" alt="Cloud 9 restro and cafe" />
+    <h2>Welcome to Vijay chowk momo center</h2>
+    <p>Momo center at Gaushala, Kathmandu</p>
+  </section>
+
+  <section id="Menu">
+    <h2>Our Menu</h2>
+    <button id="menuToggleBtn">See Full Menu</button>
+    <div id="menuImage" style="display: none;">
+      <img src="menu1.png"alt="Vijay chowk momo center menu">
+       <img src="menu2.png"alt="Vijay chowk momo center menu">
+        <img src="menu3.png"alt="Vijay chowk momo center menu">
+         <img src="menu4.png"alt="Vijay chowk momo center menu">
+          <img src="menu5.png"alt="Vijay chowk momo center menu">
+    </div>
+  </section>
+
+  <section id="Location">
+    <h2>Find Us</h2>
+    <p>Gaushala,Kathmandu</p>
+    <div style="margin-top: 20px;">
+      <iframe 
+         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28259.99068813237!2d85.30884127431639!3d27.7018805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1924b8479395%3A0xf8020245ad621cfc!2sVijay%20Chowk%20MoMo%20Center!5e0!3m2!1sen!2snp!4v1754327684096!5m2!1sen!2snp" 
+         width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>"
+    </div>
+    <p style="margin-top: 10px;">
+      <a href="https://maps.app.goo.gl/HX3wuqi8fEfaXKUY9" target="_blank" class="map-link">Open in Google Maps</a>
+    </p>
+  </section>
+  
+  <section id="Contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <p class="text-center">📍 vijaychowk, Gaushala<br>📞 +977-9827745548<br>✉️ vijaymomocenter@gmail.com</p>
+  </div>
+</section>
+
+
+  <footer>
+    &copy; 2025 vijay chowk momo center. All rights reserved.
+  </footer>
+
+  <!-- Toggle Script -->
+  <script>
+    document.getElementById("menuToggleBtn").addEventListener("click", function () {
+      var img = document.getElementById("menuImage");
+      if (img.style.display === "none" || img.style.display === "") {
+        img.style.display = "block";
+      } else {
+        img.style.display = "none";
+      }
+    });
+  </script>
+
+</body>
+</html>
